@@ -1,18 +1,21 @@
-# Conditional Statements in Python: Even or Odd Checker
+# Built-in Functions -Binary Conversion Using Built-in Functions in Python
 
 ## 🎯 Aim
-To write a Python program to check whether the given number is **even** or **odd** using `if...else` statements.
+To write a Python program to convert the number **16** into its **binary representation** using built-in Python functions.
 
 ## 🧠 Algorithm
-1. Get an input from the user.
-2. Convert the input to an integer and store it in a variable `a`.
-3. Use the modulo operator `%` to check if `a % 2 == 0`.
-   - If true, print `"EVEN"`.
-   - Else, print `"ODD"`.
-4. End the program.
+1. Assign the value `16` to a variable `a`.
+2. Use the built-in `bin()` function to convert the number to binary.
+3. Print the result.
 
 ## 🧾 Program
+```py
+a=16
+print(bin(a))
+```
 
 ## Output
+<img width="1632" height="190" alt="image" src="https://github.com/user-attachments/assets/faa0ddca-c2bb-4e3f-8856-65a64321158e" />
 
 ## Result
+Successfully wrote a Python program to convert the number **16** into its **binary representation** using built-in Python functions.
